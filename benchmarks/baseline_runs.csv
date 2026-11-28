@@ -1,0 +1,21 @@
+config,run,ms
+"Small 512x512 (0.26 MP), 3x3 blur",1,88.387
+"Small 512x512 (0.26 MP), 3x3 blur",2,134.522
+"Small 512x512 (0.26 MP), 3x3 blur",3,103.253
+"Small 512x512 (0.26 MP), 3x3 blur",4,110.617
+"Small 512x512 (0.26 MP), 3x3 blur",5,79.496
+"Medium 1600x1250 (2 MP), 3x3 blur",1,688.8
+"Medium 1600x1250 (2 MP), 3x3 blur",2,669.121
+"Medium 1600x1250 (2 MP), 3x3 blur",3,683.185
+"Medium 1600x1250 (2 MP), 3x3 blur",4,649.881
+"Medium 1600x1250 (2 MP), 3x3 blur",5,653.208
+"Large 4000x3000 (12 MP), 3x3 blur",1,3932.27
+"Large 4000x3000 (12 MP), 3x3 blur",2,4048.45
+"Large 4000x3000 (12 MP), 3x3 blur",3,3257.92
+"Large 4000x3000 (12 MP), 3x3 blur",4,3259.46
+"Large 4000x3000 (12 MP), 3x3 blur",5,3417.29
+"Large 4000x3000 (12 MP), 5x5 blur",1,6714.05
+"Large 4000x3000 (12 MP), 5x5 blur",2,6571.13
+"Large 4000x3000 (12 MP), 5x5 blur",3,6591.67
+"Large 4000x3000 (12 MP), 5x5 blur",4,6562.97
+"Large 4000x3000 (12 MP), 5x5 blur",5,6585.85
