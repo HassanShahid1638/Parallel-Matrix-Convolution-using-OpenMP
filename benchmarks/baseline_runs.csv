@@ -1,0 +1,5 @@
+image,filter,run1_ms,run2_ms,run3_ms,run4_ms,run5_ms,median_ms
+small_0.25mp.png,blur,88.4,134.5,103.3,110.6,79.5,103.3
+medium_2mp.png,blur,688.8,669.1,683.2,649.9,653.2,669.1
+large_12mp.png,blur,3932.3,4048.5,3257.9,3259.5,3417.3,3417.3
+large_12mp.png,blur5,6714.1,6571.1,6591.7,6563.0,6585.9,6585.9
