@@ -95,6 +95,12 @@ int main(int argc, char* argv[]) {
         kernel = {-1.f, -1.f, -1.f,
                   -1.f,  8.f, -1.f,
                   -1.f, -1.f, -1.f};
+    } else if (filter_name == "emboss") {
+        k_size = 3;
+        kernel = {-2.f, -1.f, 0.f, -1.f, 1.f, 1.f, 0.f, 1.f, 2.f};
+    } else if (filter_name == "blur9") {
+        k_size = 9;
+        kernel.assign(81, 1.0f / 81.0f);
     } else if (filter_name == "blur5") {
         k_size = 5;
         kernel.assign(25, 1.0f / 25.0f);
