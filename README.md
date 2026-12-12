@@ -1,23 +1,24 @@
-# Parallel Image Convolution using OpenMP
+# Parallel Image Convolution using OpenMP, MPI & Hybrid (MPI+OpenMP)
 
 **Course:** Parallel & Distributed Computing (CY426), Air University, Islamabad - Spring 2026  
 **Team:** Rahemeen Khan (241556), Hassan Shahid (241494, lead), Kashaf Zahra (241538)  
 **Instructor:** Mr. Ahmed Nawaz  
-**Current milestone:** OpenMP parallel implementation + correctness verification + speedup benchmarks (tag `v0.3-openmp`)
+**Current milestone:** Complete Multi-Paradigm Implementations (OpenMP, Pure MPI, Hybrid MPI+OpenMP) + Strong & Weak Scaling Campaign (tag `v0.4-milestone4`)
 
-A 2-D RGB image convolution engine (`blur`, `sharpen`, `edge`, `emboss`, `blur5`, `blur9`) comparing a single-thread C++17 sequential baseline (`seq_conv`) against a multi-threaded OpenMP implementation (`omp_conv`) across three decomposition variants (`rows`, `collapse`, `tiles`).
-
-## Build & Run
+## Build All 4 Engines
 ```bash
 mkdir -p build
 g++ -O3 -std=c++17 -Iinclude src/sequential.cpp -o build/seq_conv
 g++ -O3 -std=c++17 -fopenmp -Iinclude src/parallel_omp.cpp -o build/omp_conv
-./build/seq_conv --gen-tests dummy dummy
-./build/omp_conv tests/large_12mp.png build/out_omp.png blur5 4 5 rows
+mpic++ -O3 -std=c++17 -Iinclude src/parallel_mpi.cpp -o build/mpi_conv
+mpic++ -O3 -std=c++17 -fopenmp -Iinclude src/parallel_hybrid.cpp -o build/hybrid_conv
 ```
 
-## Verify Correctness & Reproduce Benchmarks
+## Run & Verify
 ```bash
-python3 tests/verify_parallel.py
-./benchmarks/run_parallel.sh
+./build/omp_conv tests/large_12mp.png build/out_omp.png blur5 4 5 rows
+mpirun --oversubscribe -np 4 ./build/mpi_conv tests/large_12mp.png build/out_mpi.png blur5 5
+mpirun --oversubscribe -np 2 ./build/hybrid_conv tests/large_12mp.png build/out_hyb.png blur5 2 5
+python3 tests/verify_m4.py
+./benchmarks/run_m4_campaign.sh
 ```
