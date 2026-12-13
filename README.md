@@ -41,3 +41,4 @@ All 54/54 MPI and Hybrid output checks are byte-identical to the sequential refe
 ![Strong Scaling Curves](docs/strong_scaling.png)
 
 ![Weak Scaling Efficiency](docs/weak_scaling.png)
+
